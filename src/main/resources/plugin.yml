@@ -1,0 +1,18 @@
+name: MCS-Prices
+version: '1.0-SNAPSHOT'
+main: rimon.MCSPrices.MCSPrices
+api-version: '1.21'
+author: Rimon
+description: A comprehensive selling plugin for Minecraft.
+depend: [Vault]
+
+commands:
+  prices:
+    description: Shows a GUI with prices of all sellable items.
+    usage: /prices
+  sell:
+    description: Opens a GUI to sell items from your inventory.
+    usage: /sell
+  sellall:
+    description: Sells all sellable items in your inventory.
+    usage: /sellall

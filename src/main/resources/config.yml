@@ -1,0 +1,49 @@
+# --------------------------------------------------
+# MCS-Prices Configuration
+# --------------------------------------------------
+#
+# This file contains the prices for all items that can be sold.
+# The format is: MATERIAL_NAME: price
+# You can find all valid material names here:
+# https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
+
+sell-prices:
+  # Ores & Minerals
+  DIAMOND: 250.0
+  EMERALD: 200.0
+  GOLD_INGOT: 50.0
+  IRON_INGOT: 25.0
+  COAL: 5.0
+  LAPIS_LAZULI: 10.0
+  REDSTONE: 8.0
+  NETHERITE_INGOT: 2000.0
+  QUARTZ: 15.0
+
+  # Farming & Food
+  WHEAT: 1.0
+  CARROT: 1.5
+  POTATO: 1.5
+  BEEF: 3.0
+  PORKCHOP: 3.0
+  CHICKEN: 2.5
+  SUGAR_CANE: 2.0
+  PUMPKIN: 4.0
+  MELON_SLICE: 0.5
+  NETHER_WART: 5.0
+
+  # Mob Drops
+  ROTTEN_FLESH: 0.5
+  BONE: 1.0
+  STRING: 1.5
+  SPIDER_EYE: 2.0
+  GUNPOWDER: 4.0
+  ENDER_PEARL: 10.0
+  BLAZE_ROD: 20.0
+  GHAST_TEAR: 100.0
+
+  # Blocks
+  OAK_LOG: 2.0
+  COBBLESTONE: 0.25
+  DIRT: 0.1
+  SAND: 0.2
+  GRAVEL: 0.2
